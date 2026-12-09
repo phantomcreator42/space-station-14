@@ -162,3 +162,12 @@
     - !type:BackgroundEffect
       background: USSP
 
+- type: trait
+  id: Xenoborg
+  name: trait-background-xenoborg-name
+  description: trait-background-xenoborg-description
+  category: BackgroundTraits
+  cost: 0
+  effects:
+    - !type:BackgroundEffect
+      background: Xenoborg
