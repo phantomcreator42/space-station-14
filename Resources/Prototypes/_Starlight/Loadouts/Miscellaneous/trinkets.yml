@@ -533,6 +533,32 @@
   groupBy: "cybernetic trinkets"
 
 - type: loadout
+  id: RightRipperArm
+  effects:
+    - !type:JobRequirementLoadoutEffect
+      requirement:
+        !type:RoleTimeRequirement
+        role: JobSurgeon
+        time: 72000 # 20 hours of turning her into a papa johns
+  storage:
+    back:
+      - RightArmCyberRipper
+  groupBy: "cybernetic trinkets"
+
+- type: loadout
+  id: LeftMechwrightArm
+  effects:
+    - !type:JobRequirementLoadoutEffect
+      requirement:
+        !type:RoleTimeRequirement
+        role: JobStationEngineer
+        time: 72000 # 20 hours of banging wrenches on things
+  storage:
+    back:
+      - LeftArmCyberMechwright
+  groupBy: "cybernetic trinkets"
+
+- type: loadout
   id: LeftCargoLeg
   effects:
     - !type:JobRequirementLoadoutEffect
