@@ -12,6 +12,11 @@ job-name-janitor-assistant = Janitor Assistant
 job-name-scurret = Emotional Support Scurret
 job-name-syndicate-scurret = Syndicate Scurret Reinforcement
 job-name-waffle-co-employee = Waffle Co. Employee
+job-name-waffle-co-private-security = Waffle Co. Private Security
+job-name-waffle-co-shipwright = Waffle Co. Shipwright
+job-name-waffle-co-pharmacist = Waffle Co. Pharmacist
+job-name-waffle-co-medic = Waffle Co. Medic
+job-name-waffle-co-cyberneticist = Waffle Co. Cyberneticist
 
 # Role timers - Apparently someone from upstream will cut us if these aren't alphabetical?
 JobBlueShield = BlueShield Officer
