@@ -1270,3 +1270,24 @@
         - Maintenance
         - SyndicateAgent
         - NuclearOperative
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoFirstMateIDCard
+  name: waffle co. private security ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoFirstMate
+    - type: IdCard
+      jobTitle: job-name-waffle-co-first-mate
+      jobIcon: JobIconWaffleCoFirstMate
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative

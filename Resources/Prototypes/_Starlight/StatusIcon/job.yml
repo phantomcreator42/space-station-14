@@ -553,3 +553,12 @@
     state: WaffleCoPrivateSecurity
   jobName: job-name-waffle-co-private-security
   isCrewJob: false
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconWaffleCoFirstMate
+  icon:
+    sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
+    state: WaffleCoFirstMate
+  jobName: job-name-waffle-co-first-mate
+  isCrewJob: false

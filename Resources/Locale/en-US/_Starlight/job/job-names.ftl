@@ -17,6 +17,7 @@ job-name-waffle-co-shipwright = Waffle Co. Shipwright
 job-name-waffle-co-pharmacist = Waffle Co. Pharmacist
 job-name-waffle-co-medic = Waffle Co. Medic
 job-name-waffle-co-cyberneticist = Waffle Co. Cyberneticist
+job-name-waffle-co-first-mate = Waffle Co. First Mate
 
 # Role timers - Apparently someone from upstream will cut us if these aren't alphabetical?
 JobBlueShield = BlueShield Officer
