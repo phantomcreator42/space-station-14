@@ -523,7 +523,7 @@
   id: JobIconWaffleCoMedic
   icon:
     sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
-    state: Medic
+    state: WaffleCoMedic
   jobName: job-name-waffle-co-medic
   isCrewJob: false
 
@@ -541,7 +541,7 @@
   id: JobIconWaffleCoShipwright
   icon:
     sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
-    state: WaffleCoEmployee
+    state: WaffleCoShipwright
   jobName: job-name-waffle-co-shipwright
   isCrewJob: false
 
@@ -550,6 +550,6 @@
   id: JobIconWaffleCoPrivateSecurity
   icon:
     sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
-    state: WaffleCoEmployee
+    state: WaffleCoPrivateSecurity
   jobName: job-name-waffle-co-private-security
   isCrewJob: false
