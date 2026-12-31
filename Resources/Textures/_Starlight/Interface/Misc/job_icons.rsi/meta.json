@@ -365,6 +365,27 @@
         {
             "name": "WaffleCoEmployee",
             "copyright": "Adroithill"
+        },
+        {
+            "name": "WaffleCoCyberneticist",
+            "copyright": "foreground icon by Happyrobot33, fqqf as used in surgeon icon, background pattern by Adroithill, combined by Phantomcreator42"
+        }
+        ,
+        {
+            "name": "WaffleCoPharmacist",
+            "copyright": "foreground icon Taken and modified from /tg/station13 from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi, Conflee as used in CBURN icon | background pattern by Adroithill, combined by Phantomcreator42"
+        },
+        {
+            "name": "WaffleCoMedic",
+            "copyright": "foreground icon Taken and modified from /tg/station113 from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi as used in medical doctor icon, background pattern by Adroithill, combined by Phantomcreator42"
+        },
+        {
+            "name": "WaffleCoShipwright",
+            "copyright": "foreground icon Taken and modified from /tg/station13 from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi, Conflee as used in ERT engineer icon, background pattern by Adroithill, combined by Phantomcreator42"
+        },
+        {
+            "name": "WaffleCoPrivateSecurity",
+            "copyright": "Background pattern by Adroithill, foreground icon by Phantomcreator42, combined by Phantomcreator42"
         }
     ]
 }
