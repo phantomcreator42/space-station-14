@@ -21,3 +21,4 @@ access-group-name-service = Service
 access-group-name-silicon = Silicon
 access-group-name-syndicate = Syndicate
 access-group-name-xenoborg = Xenoborg
+access-group-name-waffle-co-access-group = Waffle Co.

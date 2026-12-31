@@ -14,3 +14,12 @@
   id: WaffleCoBridge
   name: id-card-access-level-waffle-co-bridge
 
+
+- type: accessGroup
+  id: WaffleCoAccessGroup
+  tags:
+  - WaffleCo
+  - WaffleCoEngineering
+  - WaffleCoMedical
+  - WaffleCoBridge
+
