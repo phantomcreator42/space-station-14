@@ -1,3 +1,16 @@
 ﻿- type: accessLevel
   id: WaffleCo
   name: id-card-access-level-waffle-co
+
+- type: accessLevel
+  id: WaffleCoEngineering
+  name: id-card-access-level-waffle-co-engineering
+
+- type: accessLevel
+  id: WaffleCoMedical
+  name: id-card-access-level-waffle-co-medical
+
+- type: accessLevel
+  id: WaffleCoBridge
+  name: id-card-access-level-waffle-co-bridge
+

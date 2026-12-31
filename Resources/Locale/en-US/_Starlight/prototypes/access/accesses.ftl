@@ -60,3 +60,6 @@ id-card-access-level-visitor = Visitor
 id-card-access-level-itg = ITG
 
 id-card-access-level-waffle-co = Waffle Co.
+id-card-access-level-waffle-co-engineering = Waffle Co. Engineering
+id-card-access-level-waffle-co-bridge = Waffle Co. Bridge
+id-card-access-level-waffle-co-medical = Waffle Co. Medical

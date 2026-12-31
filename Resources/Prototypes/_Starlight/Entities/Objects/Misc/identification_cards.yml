@@ -1188,6 +1188,7 @@
         - SyndicateAgent
         - NuclearOperative
         - WaffleCo
+        - WaffleCoMedical
 
 - type: entity
   parent: [ SyndicateIDCard, BaseSyndicateContraband ]
@@ -1210,6 +1211,7 @@
         - SyndicateAgent
         - NuclearOperative
         - WaffleCo
+        - WaffleCoMedical
 
 - type: entity
   parent: [ SyndicateIDCard, BaseSyndicateContraband ]
@@ -1232,6 +1234,7 @@
         - SyndicateAgent
         - NuclearOperative
         - WaffleCo
+        - WaffleCoMedical
 
 - type: entity
   parent: [ SyndicateIDCard, BaseSyndicateContraband ]
@@ -1254,6 +1257,7 @@
         - SyndicateAgent
         - NuclearOperative
         - WaffleCo
+        - WaffleCoEngineering
 
 - type: entity
   parent: [ SyndicateIDCard, BaseSyndicateContraband ]
@@ -1298,6 +1302,7 @@
         - SyndicateAgent
         - NuclearOperative
         - WaffleCo
+        - WaffleCoBridge
 
 - type: entity
   parent: [ SyndicateIDCard, BaseSyndicateContraband ]
@@ -1365,4 +1370,5 @@
         - SyndicateAgent
         - NuclearOperative
         - WaffleCo
+        - WaffleCoBridge
 
