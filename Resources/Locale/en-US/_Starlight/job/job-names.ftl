@@ -18,6 +18,9 @@ job-name-waffle-co-pharmacist = Waffle Co. Pharmacist
 job-name-waffle-co-medic = Waffle Co. Medic
 job-name-waffle-co-cyberneticist = Waffle Co. Cyberneticist
 job-name-waffle-co-first-mate = Waffle Co. First Mate
+job-name-waffle-co-ship-captain = Waffle Co. Ship Captain
+job-name-waffle-co-inventory-specialist = Waffle Co. Inventory Specialist
+job-name-waffle-co-pilot = Waffle Co. Pilot
 
 # Role timers - Apparently someone from upstream will cut us if these aren't alphabetical?
 JobBlueShield = BlueShield Officer

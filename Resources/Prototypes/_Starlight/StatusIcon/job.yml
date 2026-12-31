@@ -562,3 +562,30 @@
     state: WaffleCoFirstMate
   jobName: job-name-waffle-co-first-mate
   isCrewJob: false
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconWaffleCoShipCaptain
+  icon:
+    sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
+    state: WaffleCoShipCaptain
+  jobName: job-name-waffle-co-ship-captain
+  isCrewJob: false
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconWaffleCoInventorySpecialist
+  icon:
+    sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
+    state: WaffleCoFirstMate
+  jobName: job-name-waffle-co-inventory-specialist
+  isCrewJob: false
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconWaffleCoPilot
+  icon:
+    sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
+    state: WaffleCoFirstMate
+  jobName: job-name-waffle-co-pilot
+  isCrewJob: false

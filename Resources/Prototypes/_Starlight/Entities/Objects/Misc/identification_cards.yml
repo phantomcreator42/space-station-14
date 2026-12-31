@@ -1291,3 +1291,68 @@
         - Maintenance
         - SyndicateAgent
         - NuclearOperative
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoInventorySpecialistIDCard
+  name: waffle co. inventory specialist ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoInventorySpecialist
+    - type: IdCard
+      jobTitle: job-name-waffle-co-inventory-specialist
+      jobIcon: JobIconWaffleCoInventorySpecialist
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative
+
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoPilotIDCard
+  name: waffle co. pilot ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoPilot
+    - type: IdCard
+      jobTitle: job-name-waffle-co-pilot
+      jobIcon: JobIconWaffleCoPilot
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoShipCaptainIDCard
+  name: waffle co. ship captain ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoShipCaptain
+    - type: IdCard
+      jobTitle: job-name-waffle-co-ship-captain
+      jobIcon: JobIconWaffleShipCaptain
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative
+

@@ -390,6 +390,18 @@
         {
             "name": "WaffleCoFirstMate",
             "copyright": "Background pattern by Adroithill, foreground icon by Phantomcreator42, combined by Phantomcreator42"
+        },
+        {
+            "name": "WaffleCoShipCaptain",
+            "copyright": "foreground icon Taken and modified from /tg/station113 from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi as used in captain icon, background pattern by Adroithill, combined by Phantomcreator42"
+        },
+        {
+            "name": "WaffleCoInventorySpecialist",
+            "copyright": "Background pattern by Adroithill, foreground icon by Phantomcreator42, combined by Phantomcreator42"
+        },
+        {
+            "name": "WaffleCoPilot",
+            "copyright": "Background pattern by Adroithill, foreground icon by Phantomcreator42, combined by Phantomcreator42"
         }
     ]
 }
