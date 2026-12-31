@@ -1165,3 +1165,108 @@
         - Maintenance
         - SyndicateAgent
         - NuclearOperative
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoCyberneticistIDCard
+  name: waffle co. cyberneticist ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoCyberneticist
+    - type: IdCard
+      jobTitle: job-name-waffle-co-cyberneticist
+      jobIcon: JobIconWaffleCoCyberneticist
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoMedicIDCard
+  name: waffle co. medic ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoMedic
+    - type: IdCard
+      jobTitle: job-name-waffle-co-medic
+      jobIcon: JobIconWaffleCoMedic
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoPharmacistIDCard
+  name: waffle co. pharmacist ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoPharmacist
+    - type: IdCard
+      jobTitle: job-name-waffle-co-pharmacist
+      jobIcon: JobIconWaffleCoPharmacist
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoShipwrightIDCard
+  name: waffle co. shipwright ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoShipwright
+    - type: IdCard
+      jobTitle: job-name-waffle-co-shipwright
+      jobIcon: JobIconWaffleCoShipwright
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative
+
+- type: entity
+  parent: [ SyndicateIDCard, BaseSyndicateContraband ]
+  id: WaffleCoPrivateSecurityIDCard
+  name: waffle co. private security ID card
+  components:
+    - type: Sprite
+      sprite: _Starlight/Objects/Misc/id_cards.rsi
+      layers:
+        - state: syndi
+        - sprite: *starlight-icon-rsi
+          offset: *icon-offset
+          state: WaffleCoPrivateSecurity
+    - type: IdCard
+      jobTitle: job-name-waffle-co-private-security
+      jobIcon: JobIconWaffleCoPrivateSecurity
+    - type: Access
+      tags:
+        - Maintenance
+        - SyndicateAgent
+        - NuclearOperative
