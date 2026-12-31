@@ -577,7 +577,7 @@
   id: JobIconWaffleCoInventorySpecialist
   icon:
     sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
-    state: WaffleCoFirstMate
+    state: WaffleCoInventorySpecialist
   jobName: job-name-waffle-co-inventory-specialist
   isCrewJob: false
 
@@ -586,6 +586,6 @@
   id: JobIconWaffleCoPilot
   icon:
     sprite: /Textures/_Starlight/Interface/Misc/job_icons.rsi
-    state: WaffleCoFirstMate
+    state: WaffleCoPilot
   jobName: job-name-waffle-co-pilot
   isCrewJob: false
