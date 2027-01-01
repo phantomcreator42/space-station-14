@@ -6,6 +6,7 @@
     - PietyVendInventory
     - PrideDrobeInventory
     - LegalDrobeInventory
+    - WaffleDrobeInventory
 
 - type: !PartialOnly entity
   id: VendingMachineRestockMedical

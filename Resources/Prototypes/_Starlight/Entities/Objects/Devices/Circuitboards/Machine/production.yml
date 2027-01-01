@@ -1001,6 +1001,21 @@
         Glass: 2
 
 - type: entity
+  id: VendingMachineWaffleDrobeCircuitboard
+  parent: [BaseMachineCircuitboard, BaseMinorContraband]
+  name: WaffleDrobe circuitboard
+  description: A machine printed circuit board for a WaffleDrobe machine
+  components:
+    - type: Sprite
+      state: cpu_syndicate
+    - type: MachineBoard
+      prototype: VendingMachineWaffleDrobeEmpty
+      stackRequirements:
+        Steel: 5
+        Manipulator: 1
+        Glass: 2
+
+- type: entity
   id: VendingMachineRoboDrobeCircuitboard
   parent: BaseMachineCircuitboard
   name: RoboDrobe circuitboard

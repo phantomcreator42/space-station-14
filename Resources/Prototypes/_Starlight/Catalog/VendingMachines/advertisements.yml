@@ -33,3 +33,9 @@
   values:
     prefix: advertisement-nanomedgold-
     count: 9
+
+- type: localizedDataset
+  id: WaffleDrobeAds
+  values:
+    prefix: advertisement-waffle-
+    count: 4

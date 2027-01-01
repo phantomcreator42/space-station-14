@@ -1494,3 +1494,45 @@
   components:
     - type: EmptyVendingMachine
 
+
+- type: entity
+  parent: VendingMachine
+  id: VendingMachineWaffleDrobe
+  name: WaffleDrobe
+  description: Wardrobe machine for Waffle Co. staff. Contains a variety of clothing and accessories for use in the waffle-selling workplace. Smells syrupy.
+  components:
+  - type: VendingMachine
+    pack: WaffleDrobeInventory
+    showPrices: false
+    offState: off
+    brokenState: broken
+    normalState: normal-unshaded
+  - type: Machine
+    board: VendingMachineWaffleDrobeCircuitboard
+  - type: DatasetVocalizer
+    dataset: WaffleDrobeAds
+  - type: SpeakOnUIClosed
+    pack: WaffleDrobeGoodbyes
+  - type: Sprite
+    sprite: _Starlight/Structures/Machines/VendingMachines/waffledrobe.rsi
+    layers:
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.Base"]
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.BaseUnshaded"]
+      shader: unshaded
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  - type: PointLight
+    radius: 1.5
+    energy: 3.0
+    color: "#df8329"
+  - type: AccessReader
+    access: [["NuclearOperative"], ["SyndicateAgent"], ["WaffleCo"]]
+
+- type: entity
+  parent: VendingMachineWaffleDrobe
+  id: VendingMachineWaffleDrobeEmpty
+  suffix: Empty
+  components:
+  - type: EmptyVendingMachine

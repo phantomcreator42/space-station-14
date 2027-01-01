@@ -15,3 +15,9 @@
   values:
     prefix: thankyou-legaldrobe-
     count: 5
+
+- type: localizedDataset
+  id: WaffleDrobeGoodbyes
+  values:
+    prefix: thankyou-waffle-
+    count: 4

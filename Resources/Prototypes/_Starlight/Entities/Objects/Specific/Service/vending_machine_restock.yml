@@ -24,6 +24,7 @@
     canRestock:
     - ChemVendInventorySyndicate
     - SyndieDrobeInventory
+    - WaffleDrobeInventory
   - type: Sprite
     layers:
     - state: base

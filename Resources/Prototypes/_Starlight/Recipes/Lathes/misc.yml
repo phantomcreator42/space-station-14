@@ -367,6 +367,14 @@
      Glass: 500
 
 - type: latheRecipe
+  id: VendingMachineWaffleDrobeCircuitboard
+  result: VendingMachineWaffleDrobeCircuitboard
+  completetime: 4
+  materials:
+     Steel: 100
+     Glass: 500
+
+- type: latheRecipe
   id: VendingBarDrobeCircuitboard
   result: VendingBarDrobeCircuitboard
   completetime: 4

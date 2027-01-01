@@ -1,0 +1,16 @@
+﻿- type: vendingMachineInventory
+  id: WaffleDrobeInventory
+  startingInventory:
+    ClothingHandsGlovesColorBrown: 10
+    ClothingHandsGlovesColorOrange: 10
+    ClothingHandsGlovesColorLightBrown: 10
+    WaffleCoFlippo: 3
+  contrabandInventory: # Doesn't include roffles, no knockoffs allowed.
+    FoodBakedWaffle: 5
+    FoodBakedWaffleSoy: 5
+    FoodBakedWaffleSoylent: 5
+  emaggedInventory: # Waffle Drobe emagged inventory, consists of their syndicate clothing for more illicit operations.
+    ClothingHeadHatOutlawHat: 3
+    ClothingHeadHatSyndie: 5
+    ClothingUniformJumpsuitOperative: 5
+    ClothingUniformJumpskirtOperative: 5
